@@ -1,0 +1,14 @@
+name: Feature request or feedback
+description: An idea, a usability problem or general feedback.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [New feature, Usability, Accessibility, Documentation, Other]
+    validations: { required: true }
+  - type: textarea
+    id: need
+    attributes: { label: What would you like, and why?, description: "Describe what you were trying to do. Please don't include private text." }
+    validations: { required: true }

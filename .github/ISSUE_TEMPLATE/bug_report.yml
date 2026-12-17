@@ -1,0 +1,26 @@
+name: Bug report
+description: Something doesn't work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please don't include passwords, personal messages, documents or full device logs. Security problems: use the security advisory form instead (see SECURITY.md)."
+  - type: input
+    id: version
+    attributes: { label: App version, description: "Shown in the app's About screen or the release name, e.g. 0.1.0-alpha.1" }
+    validations: { required: true }
+  - type: input
+    id: platform
+    attributes: { label: Device and system version, description: "e.g. Pixel 7, Android 15" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What you expected and what happened }
+    validations: { required: true }
+  - type: textarea
+    id: extra
+    attributes: { label: Anything else (optional), description: "Screenshots only if they show no private text." }

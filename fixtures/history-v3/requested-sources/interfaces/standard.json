@@ -1,0 +1,32 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "InterfaceProfile",
+  "metadata": {
+    "id": "standard",
+    "name": "Standard controls",
+    "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+  },
+  "spec": {
+    "bindings": {
+      "tapNext": { "trigger": "tap.right", "action": "nav.next" },
+      "tapPrevious": { "trigger": "tap.left", "action": "nav.previous" },
+      "swipeNext": { "trigger": "swipe.left", "action": "nav.next" },
+      "swipePrevious": { "trigger": "swipe.right", "action": "nav.previous" },
+      "keyNext": { "trigger": "key.ArrowRight", "action": "nav.next" },
+      "keyPrevious": { "trigger": "key.ArrowLeft", "action": "nav.previous" },
+      "pageDown": { "trigger": "key.PageDown", "action": "nav.next" },
+      "pageUp": { "trigger": "key.PageUp", "action": "nav.previous" },
+      "keyReturn": { "trigger": "key.Escape", "action": "nav.return" },
+      "tapPause": { "trigger": "tap.center", "action": "playback.pause", "when": ["playing"] },
+      "tapResume": { "trigger": "tap.center", "action": "playback.resume", "when": ["paused"] },
+      "spacePause": { "trigger": "key.Space", "action": "playback.pause", "when": ["playing"] },
+      "spaceResume": { "trigger": "key.Space", "action": "playback.resume", "when": ["paused"] },
+      "enterResume": { "trigger": "key.Enter", "action": "playback.resume", "when": ["paused"] },
+      "controlPrevious": { "trigger": "control.previous", "action": "nav.previous" },
+      "controlNext": { "trigger": "control.next", "action": "nav.next" },
+      "controlPause": { "trigger": "control.playPause", "action": "playback.pause", "when": ["playing"] },
+      "controlResume": { "trigger": "control.playPause", "action": "playback.resume", "when": ["paused"] },
+      "controlReturn": { "trigger": "control.return", "action": "nav.return" }
+    }
+  }
+}

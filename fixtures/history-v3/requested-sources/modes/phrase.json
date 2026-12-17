@@ -1,0 +1,59 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": {
+    "id": "phrase",
+    "name": "Phrase-based reading",
+    "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+  },
+  "spec": {
+    "selection": {
+      "focusUnit": "phrase"
+    },
+    "context": {
+      "layer": "sentence",
+      "before": 1,
+      "after": 0
+    },
+    "presentation": {
+      "layout": {
+        "policy": "layout.paginated",
+        "version": "1"
+      },
+      "emphasis": {
+        "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+            "background": "highlight"
+          }
+        },
+        "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+            "color": "muted"
+          }
+        }
+      }
+    },
+    "navigation": {
+      "step": "phrase"
+    },
+    "interaction": {
+      "bindings": {
+        "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+            "granularity": "sentence"
+          }
+        }
+      }
+    },
+    "timing": {
+      "policy": "timing.manual",
+      "version": "1"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "adaptive-reader",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core --noEmit && tsc -p packages/dom --noEmit && tsc -p apps/lab --noEmit",
+    "test:e2e": "npm run e2e -w @reader/lab",
+    "dev": "npm run dev -w @reader/lab",
+    "app:pwa": "npm exec -w @reader/lab -- vite build --config ../pwa/vite.config.ts",
+    "app:pwa:serve": "node apps/pwa/serve.mjs",
+    "app:android": "node apps/android/build.mjs",
+    "device": "node tools/device/device.mjs",
+    "app:windows": "powershell -ExecutionPolicy Bypass -File apps/pwa/install-windows.ps1",
+    "app:windows:release": "powershell -ExecutionPolicy Bypass -File apps/pwa/install-windows.ps1 -Release"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}

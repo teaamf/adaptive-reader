@@ -1,0 +1,12 @@
+{
+  "apiVersion": "reading.local/v0alpha2",
+  "kind": "ControlSurface",
+  "metadata": { "id": "standard", "version": 3, "name": "Controls always shown", "description": "ADR-013: a top bar and a bottom bar with space of their own. Version 3: the first one executed from a document (R3.4); 2: O17; 1: R2.6." },
+  "spec": {
+    "names": "reader",
+    "bars": {
+      "top": { "edge": "top", "order": 0, "sizePx": 48, "groups": [["contents"], ["title"], ["settings"]] },
+      "bottom": { "edge": "bottom", "order": 0, "sizePx": 56, "groups": [["previous"], ["progress"], [{ "control": "playPause", "states": ["manual", "paused"], "prominent": true }, { "control": "playPause", "states": ["playing"] }, { "control": "return", "show": "text", "prominent": true }], ["next"]] }
+    }
+  }
+}

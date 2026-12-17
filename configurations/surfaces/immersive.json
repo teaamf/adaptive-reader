@@ -1,0 +1,14 @@
+{
+  "apiVersion": "reading.local/v0alpha2",
+  "kind": "ControlSurface",
+  "metadata": { "id": "immersive", "version": 2, "name": "Controls hidden until needed", "description": "r24: one slim strip always shows the control that reveals the rest, and Play or Pause whenever automatic progression is on (version 2, owner R3.6 observation). The revealed bars cover the text, so playing waits while they show." },
+  "spec": {
+    "names": "reader",
+    "hideRevealedOn": "reading",
+    "bars": {
+      "strip": { "edge": "bottom", "order": 0, "sizePx": 32, "groups": [["reveal"], [{ "control": "playPause", "show": "both", "states": ["paused", "playing"] }]] },
+      "top": { "edge": "top", "order": 0, "sizePx": 48, "allocation": "overlay", "visibility": "revealed", "groups": [["contents"], ["title"], ["settings"]] },
+      "bottom": { "edge": "bottom", "order": 1, "sizePx": 56, "allocation": "overlay", "visibility": "revealed", "groups": [["previous"], ["progress"], [{ "control": "return", "show": "text", "prominent": true }], ["next"]] }
+    }
+  }
+}

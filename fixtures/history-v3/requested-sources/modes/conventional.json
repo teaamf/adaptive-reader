@@ -1,0 +1,53 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": {
+    "id": "conventional",
+    "name": "Conventional reading",
+    "description": "Paginated text; pages are computed by the layout and navigated like any other layer."
+  },
+  "spec": {
+    "selection": {
+      "focusUnit": "page"
+    },
+    "context": {
+      "layer": "page",
+      "before": 0,
+      "after": 0
+    },
+    "presentation": {
+      "layout": {
+        "policy": "layout.paginated",
+        "version": "1",
+        "params": {
+          "maxLineLengthCh": 66
+        }
+      }
+    },
+    "navigation": {
+      "step": "page"
+    },
+    "interaction": {
+      "bindings": {
+        "paraFwd": {
+          "trigger": "key.ArrowDown",
+          "action": "nav.next",
+          "payload": {
+            "granularity": "paragraph"
+          }
+        },
+        "paraBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+            "granularity": "paragraph"
+          }
+        }
+      }
+    },
+    "timing": {
+      "policy": "timing.manual",
+      "version": "1"
+    }
+  }
+}

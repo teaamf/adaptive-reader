@@ -1,0 +1,62 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": {
+    "id": "rsvp-word",
+    "name": "Word-by-word RSVP",
+    "description": "One word at a time in the magnified pane, advanced by the pacer. Pause, step back and return are always available."
+  },
+  "spec": {
+    "selection": {
+      "focusUnit": "word"
+    },
+    "context": {
+      "layer": "sentence",
+      "before": 0,
+      "after": 0
+    },
+    "presentation": {
+      "layout": {
+        "policy": "layout.focus-panel",
+        "version": "1",
+        "params": {
+          "panelScale": 3
+        }
+      },
+      "emphasis": {
+        "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+            "background": "highlight"
+          }
+        }
+      }
+    },
+    "navigation": {
+      "step": "word"
+    },
+    "interaction": {
+      "bindings": {
+        "tick": {
+          "trigger": "clock.unitEnd",
+          "action": "nav.next"
+        },
+        "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+            "granularity": "sentence"
+          }
+        }
+      }
+    },
+    "timing": {
+      "policy": "timing.wpm",
+      "version": "1",
+      "params": {
+        "wpm": 240
+      }
+    }
+  }
+}

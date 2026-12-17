@@ -1,0 +1,23 @@
+{
+ "schema": "history-v4-plan2-scenario/1",
+ "scenario": "p3-modes-and-freeze",
+ "description": "Timed phrases, a switch to timed sentences, a lifecycle freeze (system pause) and resume, then manual phrases",
+ "steps": [
+  "mode paced-phrase",
+  "playback.resume",
+  "tick 3000 ms",
+  "mode paced-sentence",
+  "tick 3000 ms",
+  "document freeze event",
+  "clock +1000 ms",
+  "document resume event",
+  "mode phrase",
+  "nav.next x2",
+  "nav.previous"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxkrtk9n-ll6ly3.export-mxkrtm48-0j228q.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxkrtk9n-ll6ly3.export-mxkrtm48-0j228q.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxkrtk9n-ll6ly3.export-mxkrtm48-0j228q.manifest.json"
+ }
+}

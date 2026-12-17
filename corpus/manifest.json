@@ -1,0 +1,83 @@
+{
+  "schema": "corpus-manifest/1",
+  "retrieved": "2026-11-18",
+  "documents": [
+    {
+      "id": "alice",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "language": "en",
+      "year": 1865,
+      "file": "raw/pg11-images.html",
+      "format": "text/html",
+      "sha256": "ed5ae759a00c294b8879001f791fdfab55bdf2062242135758c5c97f97c4c737",
+      "source": "https://gutenberg.pglaf.org/cache/epub/11/pg11-images.html",
+      "canonicalSource": "https://www.gutenberg.org/ebooks/11",
+      "licence": "Public domain in the USA; Project Gutenberg License (included in the file)",
+      "import": {},
+      "tests": "narrative prose, dialogue, chapters, punctuation"
+    },
+    {
+      "id": "alice-txt",
+      "title": "Alice's Adventures in Wonderland (plain text)",
+      "author": "Lewis Carroll",
+      "language": "en",
+      "year": 1865,
+      "file": "raw/pg11.txt",
+      "format": "text/plain",
+      "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "source": "https://gutenberg.pglaf.org/cache/epub/11/pg11.txt",
+      "canonicalSource": "https://www.gutenberg.org/ebooks/11",
+      "licence": "Public domain in the USA; Project Gutenberg License (included in the file)",
+      "import": {},
+      "tests": "plain-text import, hard-wrapped lines, chapter headings without markup"
+    },
+    {
+      "id": "sherlock",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "language": "en",
+      "year": 1892,
+      "file": "raw/pg1661-images.html",
+      "format": "text/html",
+      "sha256": "02932f024deef2245d91362af5220f367c2c2dd5ba55bffd750a9015e7d5d7ae",
+      "source": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661-images.html",
+      "canonicalSource": "https://www.gutenberg.org/ebooks/1661",
+      "licence": "Public domain in the USA; Project Gutenberg License (included in the file)",
+      "import": {},
+      "tests": "long book, twelve stories, nested parts (h3), chapter navigation, performance"
+    },
+    {
+      "id": "mandarim",
+      "title": "O Mandarim",
+      "author": "Eça de Queirós",
+      "language": "pt",
+      "year": 1880,
+      "file": "raw/pg16384-images.html",
+      "format": "text/html",
+      "sha256": "6f8e42da7f3cd9ba377f7f5dc1c28a3cfb82049948696987a5cf24d2f2e64487",
+      "source": "https://gutenberg.pglaf.org/cache/epub/16384/pg16384-images.html",
+      "canonicalSource": "https://www.gutenberg.org/ebooks/16384",
+      "licence": "Public domain in the USA; Project Gutenberg License (included in the file)",
+      "import": {},
+      "tests": "European Portuguese, accents, historical spelling, Portuguese segmentation"
+    },
+    {
+      "id": "plos-rsvp",
+      "title": "Perceptual and Cognitive Factors Imposing \"Speed Limits\" on Reading Rate: A Study with the Rapid Serial Visual Presentation",
+      "author": "Silvia Primativo, Donatella Spinelli, Pierluigi Zoccolotti, Maria De Luca, Marialuisa Martelli",
+      "citation": "PLOS ONE 11(4): e0153786 (2016). doi:10.1371/journal.pone.0153786",
+      "language": "en",
+      "year": 2016,
+      "file": "raw/plos-pone-0153786.html",
+      "format": "text/html",
+      "sha256": "ad77ddc91a0bb42377148b7af348d4245d45e4515b09246c0530d7464a1ecca3",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0153786",
+      "canonicalSource": "https://doi.org/10.1371/journal.pone.0153786",
+      "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "import": { "contentRoot": "#artText", "exclude": [".figure-inline-download"], "blocks": { ".figcaption": "caption" } },
+      "related": { "file": "raw/plos-pone-0153786.xml", "sha256": "9376116c44e93f5ef450c32701d52b20ffa7ff494bb15ea9687dd08e1024a59d", "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0153786&type=manuscript", "note": "JATS XML of the same article, kept for provenance and a possible later JATS importer" },
+      "tests": "scientific vocabulary, sections, citations, references, figure captions, tables, abbreviations, numbers; a real publisher page with 71 script occurrences (untrusted import)"
+    }
+  ]
+}

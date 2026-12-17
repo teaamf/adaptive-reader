@@ -1,0 +1,17 @@
+{
+ "schema": "history-v3-scenario/1",
+ "scenario": "h3-computed-pages",
+ "description": "Conventional paginated reading: three page turns, large text (relayout: a new computed page layer), two more turns and one back",
+ "steps": [
+  "mode conventional",
+  "nav.next ×3",
+  "setLargeText(true)",
+  "nav.next ×2",
+  "nav.previous"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxfda45g-0z5ey3.export-mxfda8du-ji6sru.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxfda45g-0z5ey3.export-mxfda8du-ji6sru.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxfda45g-0z5ey3.export-mxfda8du-ji6sru.manifest.json"
+ }
+}

@@ -1,0 +1,122 @@
+:root {
+  --ui-bg: #f3f1ec; --ui-fg: #1d1b18; --ui-line: #d8d3c8; --ui-accent: #2f5fb3; --ui-on-accent: #fff;
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ui-bg: #232220; --ui-fg: #ece8e1; --ui-line: #3a3833; --ui-accent: #8fb3ff; --ui-on-accent: #1b1a18; } /* white on #8fb3ff was about 2.09:1 (O16) */
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body { background: var(--ui-bg); color: var(--ui-fg); }
+.lab { display: flex; flex-direction: column; height: 100dvh; }
+/* ADR-012, F-R1-5: one fixed-height line that scrolls sideways when it does not fit. It never wraps, so
+   controls appearing or disappearing (Play, Speed, Return) can never change the reading area's height. */
+.toolbar { display: flex; flex-wrap: nowrap; gap: 8px 12px; align-items: center; padding: 0 16px; height: 48px; flex: none; overflow-x: auto; overflow-y: hidden; white-space: nowrap; scrollbar-width: thin; border-bottom: 1px solid var(--ui-line); font-size: 14px; }
+.toolbar > * { flex: none; }
+/* The reading controls never scroll away (review of ADR-012, finding 3); only the settings beside them scroll. */
+.toolbar.reading { overflow: hidden; padding: 0; gap: 0; }
+.toolbar.reading .controls { display: flex; gap: 6px; align-items: center; padding: 0 8px 0 12px; height: 100%; border-right: 1px solid var(--ui-line); }
+.toolbar.reading .controls button { min-width: 44px; min-height: 40px; } /* larger than the 24 px floor: touch and E Ink */
+.toolbar.reading .settings { display: flex; gap: 8px 12px; align-items: center; flex: 1; min-width: 0; height: 100%; padding: 0 16px 0 12px; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
+.toolbar.reading .settings > * { flex: none; }
+.overlay .report:focus { outline: 2px solid var(--ui-accent); outline-offset: -2px; }
+.toolbar label { display: flex; gap: 6px; align-items: center; }
+.toolbar select, .toolbar button { font: inherit; padding: 4px 8px; min-height: 32px; }
+.toolbar .primary { background: var(--ui-accent); color: var(--ui-on-accent); border: none; border-radius: 4px; padding: 4px 12px; }
+/* The stage holds the reading area; messages and panels float over it (overlays), never beside it. */
+.stage { position: relative; flex: 1; min-height: 0; display: flex; }
+.stage > .reader { flex: 1; min-width: 0; min-height: 0; }
+.overlay { position: absolute; left: 0; right: 0; z-index: 2; display: flex; flex-direction: column; pointer-events: none; }
+.overlay > * { pointer-events: auto; }
+.overlay.top { top: 0; }
+.overlay.bottom { bottom: 0; }
+/* A sheet owns the screen while it is open: above the overlay bars, which stay where they were for the return to reading. */
+.std .overlay.bottom { z-index: 4; }
+.overlay .report { background: var(--ui-bg); border-top: 1px solid var(--ui-line); box-shadow: 0 -2px 8px rgb(0 0 0 / 0.15); max-height: 45dvh; }
+.overlay .error { background: var(--ui-bg); box-shadow: 0 2px 8px rgb(0 0 0 / 0.15); }
+/* One fixed-height line: status text changes on every page turn and must never resize the reading area
+   (a wrapping status bar made every page turn relayout the whole book). */
+.status { display: flex; flex-wrap: nowrap; gap: 16px; padding: 0 16px; height: 30px; align-items: center; overflow-x: auto; white-space: nowrap; border-top: 1px solid var(--ui-line); font-size: 13px; flex: none; }
+.status > * { flex: none; }
+.status .focus { color: var(--ui-accent); }
+.status .link { background: none; border: none; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; padding: 0 2px; min-height: 24px; } /* WCAG 2.5.8 (UX-7) */
+.report { max-height: 30dvh; overflow: auto; padding: 8px 16px; border-top: 1px solid var(--ui-line); font-size: 12px; }
+.report table { border-collapse: collapse; width: 100%; }
+.compose select, .compose button, .compose input { min-height: 24px; } /* WCAG 2.5.8 target size */
+.compose table { table-layout: fixed; }
+.compose td:first-child { width: 38%; overflow-wrap: normal; }
+.compose td:last-child { width: 5em; white-space: nowrap; }
+.compose td select { width: 100%; }
+.report td, .report th { border-bottom: 1px solid var(--ui-line); padding: 2px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.error { color: #b3261e; padding: 8px 16px; margin: 0; }
+.shelf-bar { border-bottom: none; }
+.shelf-bar select[data-testid=document] { max-width: 18em; }
+.shelf-bar select[data-testid=chapter] { max-width: 16em; }
+.toolbar .file { position: relative; cursor: pointer; text-decoration: underline; }
+.toolbar .file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.notice { margin: 0; padding: 8px 16px; background: color-mix(in srgb, var(--ui-accent) 12%, var(--ui-bg)); box-shadow: 0 2px 8px rgb(0 0 0 / 0.15); font-size: 14px; }
+
+/* ---------- shared by both surfaces ---------- */
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* The boundary message floats over the text (it never resizes the reading area) and lets taps through. */
+.overlay > .boundary { pointer-events: none; align-self: center; margin: 8px; padding: 6px 14px; border-radius: 999px; background: var(--ui-fg); color: var(--ui-bg); font-size: 14px; box-shadow: 0 2px 8px rgb(0 0 0 / 0.2); }
+
+/* ---------- the standard surface (ADR-013) ---------- */
+.std { display: flex; flex-direction: column; height: 100dvh; position: relative; }
+/* The requested surface measured out of sight (O30 §2): laid out at the window's width, never seen, never scrolled to. */
+.std-probe { position: absolute; left: 0; right: 0; top: 0; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+/* Behind a modal sheet (z-index 2 overlays paint above it): transparent, it only catches the click that closes. */
+.std > .scrim { position: fixed; inset: 0; z-index: 1; }
+/* Regions take their height from the surface data; they never wrap, so the reading area never changes size. */
+.std-region { display: flex; flex-wrap: nowrap; align-items: center; gap: 4px; padding: 0 4px; flex: none; overflow: hidden; }
+.std-region[hidden] { display: none; }
+.std-region.top { border-bottom: 1px solid var(--ui-line); }
+.std-region.bottom { border-top: 1px solid var(--ui-line); }
+/* Groups of a bar: the title and progress take the free width; the others keep their size. */
+.std-group { display: contents; }
+/* A bar smaller than 44 px (the immersive strip) shrinks its buttons to fit it, never below the bar's own size (24 px minimum, WCAG 2.2 SC 2.5.8). */
+.std-region .std-btn { min-height: 0; height: min(44px, 100%); }
+/* Overlay bars (R3.4) lie over the text inside the stage, above the sheets' scrim but below the sheets themselves (F-R36-1:
+   until then the sheets had 2 and these 3, so they hid the end of Settings and Contents). Inert while a sheet is open. */
+.std-overbars { position: absolute; left: 0; right: 0; z-index: 3; display: flex; flex-direction: column; }
+.std-overbars.top { top: 0; }
+.std-overbars.bottom { bottom: 0; }
+.std-region.overlaid { background: var(--ui-bg); box-shadow: 0 0 8px rgb(0 0 0 / 0.18); }
+.std-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; min-height: 44px; padding: 0 10px;
+  font: inherit; font-size: 15px; color: inherit; background: none; border: 1px solid transparent; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+.std-btn:hover { background: color-mix(in srgb, var(--ui-fg) 8%, transparent); }
+.std-btn:disabled { opacity: 0.55; cursor: default; }
+.std-btn.primary { background: var(--ui-accent); color: var(--ui-on-accent); }
+.std-btn > [aria-hidden] { font-size: 18px; line-height: 1; }
+.std-btn.arrow > [aria-hidden] { font-size: 30px; }
+.std :focus-visible { outline: 2px solid var(--ui-accent); outline-offset: 2px; }
+.std .reader:focus-visible { outline-offset: -2px; }
+.std-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: center; font-size: 14px; }
+.std-progress { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 13px; line-height: 1.35; }
+.std-progress > span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.std-progress .chapter { font-size: 12px; }
+.std .notice { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.std .notice p { margin: 0; flex-basis: 100%; }
+.sheet { width: 100%; max-width: 40rem; margin: 0 auto; max-height: min(70dvh, calc(100dvh - 140px)); overflow: auto; padding: 4px 16px 16px;
+  background: var(--ui-bg); border: 1px solid var(--ui-line); border-bottom: none; border-radius: 12px 12px 0 0; box-shadow: 0 -2px 12px rgb(0 0 0 / 0.2); font-size: 15px; }
+.sheet:focus { outline: 2px solid var(--ui-accent); outline-offset: -2px; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: sticky; top: 0; background: var(--ui-bg); padding-top: 4px; }
+.sheet h2 { font-size: 17px; margin: 0; }
+.sheet h3 { font-size: 15px; margin: 16px 0 4px; }
+.sheet p { margin: 8px 0; }
+.sheet .row { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; }
+.sheet select, .sheet input:not([type=checkbox]):not([type=file]) { font: inherit; min-height: 44px; width: 100%; max-width: 100%; padding: 4px 8px; }
+.sheet .check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.sheet .check input { width: 24px; height: 24px; margin: 0; }
+.sheet .with-reset { display: flex; gap: 8px; align-items: center; }
+.sheet .with-reset select { flex: 1; min-width: 0; }
+.sheet .buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.sheet .buttons .std-btn, .notice .std-btn { border-color: var(--ui-line); }
+.sheet .chapters { list-style: none; margin: 4px 0; padding: 0; }
+.sheet .chapters button { width: 100%; min-height: 44px; padding: 6px 8px; text-align: left; font: inherit; color: inherit; background: none; border: none; border-bottom: 1px solid var(--ui-line); cursor: pointer; }
+.sheet .chapters button[aria-current] { font-weight: 600; background: color-mix(in srgb, var(--ui-accent) 14%, var(--ui-bg)); }
+.sheet .presets { padding-left: 1.2em; }
+.std-btn.file { position: relative; }
+.std-btn.file:focus-within, .toolbar .file:focus-within { outline: 2px solid var(--ui-accent); outline-offset: 2px; } /* the file input itself is invisible (review P2-4) */
+.std-btn.file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }

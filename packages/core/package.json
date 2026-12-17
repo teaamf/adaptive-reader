@@ -1,0 +1,10 @@
+{
+  "name": "@reader/core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "ajv": "^8.20.0"
+  }
+}

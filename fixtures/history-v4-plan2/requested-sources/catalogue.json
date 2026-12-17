@@ -1,0 +1,16 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "PresetCatalogue",
+  "metadata": { "id": "presets", "description": "The presets, in the order readers see them, with their reader-facing names (R3.1b, R3-F7: a new preset is data, not a code edit). `offered: false` keeps a preset out of the standard reader interface; the laboratory still lists it with its status." },
+  "spec": {
+    "presets": [
+      { "id": "conventional", "readerName": "Classic pages", "offered": true },
+      { "id": "phrase", "readerName": "Phrase steps", "offered": true },
+      { "id": "magnified-pane", "readerName": "Magnifier with context", "offered": true },
+      { "id": "magnified-inline", "readerName": "In-text magnifier", "offered": false, "status": "reserved", "why": "layout.inline-magnify is reserved, not implemented (F-AUD-6): it would always fall back to the pane" },
+      { "id": "rsvp-word", "readerName": "One word at a time", "offered": true },
+      { "id": "paced-phrase", "readerName": "Paced phrases", "offered": true },
+      { "id": "paced-sentence", "readerName": "Paced sentences", "offered": true }
+    ]
+  }
+}

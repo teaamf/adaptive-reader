@@ -1,0 +1,1491 @@
+{
+ "schema": "golden-v3/1",
+ "scenario": "t1-obstruction-hold",
+ "description": "O17 T1: playing → held while obstructed (no progress) → resumes when the obstruction ends",
+ "capturedAt": "f9b988c",
+ "configurations": {
+  "2ae7756a549bfa89f995b3fb96f20044a3e3a9857dfcd3054c9a2232a9e3974f": {
+   "id": "rsvp-word",
+   "focus": {
+    "layer": "word"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "word"
+   },
+   "playback": "timed",
+   "bindings": {
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "2ae7756a549bfa89f995b3fb96f20044a3e3a9857dfcd3054c9a2232a9e3974f"
+  },
+  "dc733816f271d6dabd26a308601a29c90cb1aa61e0481394771d7eaccf4acdca": {
+   "id": "paced-phrase",
+   "focus": {
+    "layer": "phrase"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 1,
+    "after": 0
+   },
+   "navigation": {
+    "step": "phrase"
+   },
+   "playback": "timed",
+   "bindings": {
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "dc733816f271d6dabd26a308601a29c90cb1aa61e0481394771d7eaccf4acdca"
+  },
+  "43974c9d9c0a06ebffbeccf00299b7ec8320d1562a67f7f744131d8ab59d04db": {
+   "id": "paced-sentence",
+   "focus": {
+    "layer": "sentence"
+   },
+   "context": {
+    "layer": "paragraph",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "sentence"
+   },
+   "playback": "timed",
+   "bindings": {
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "43974c9d9c0a06ebffbeccf00299b7ec8320d1562a67f7f744131d8ab59d04db"
+  },
+  "8bbcc42c3c0bddf559b18503194c382197f5e0033f2acc380c9176cdd60c4e6a": {
+   "id": "conventional",
+   "focus": {
+    "layer": "page"
+   },
+   "context": {
+    "layer": "page",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "page"
+   },
+   "playback": "manual",
+   "bindings": {
+    "paraFwd": {
+     "trigger": "key.ArrowDown",
+     "action": "nav.next",
+     "payload": {
+      "granularity": "paragraph"
+     }
+    },
+    "paraBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "paragraph"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.manual",
+    "params": {}
+   },
+   "effectiveHash": "8bbcc42c3c0bddf559b18503194c382197f5e0033f2acc380c9176cdd60c4e6a"
+  },
+  "7a57547ec46312ade9d5716934ea355ae6f21982ae6bbed05befe3a8e59dd75a": {
+   "id": "phrase",
+   "focus": {
+    "layer": "phrase"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 1,
+    "after": 0
+   },
+   "navigation": {
+    "step": "phrase"
+   },
+   "playback": "manual",
+   "bindings": {
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.manual",
+    "params": {}
+   },
+   "effectiveHash": "7a57547ec46312ade9d5716934ea355ae6f21982ae6bbed05befe3a8e59dd75a"
+  },
+  "ba007240e7d549f8d6ef1e703775d2022d00dabfc23a042d29e688c7a24819f0": {
+   "id": "magnified-pane",
+   "focus": {
+    "layer": "phrase"
+   },
+   "context": {
+    "layer": "paragraph",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "phrase"
+   },
+   "playback": "manual",
+   "bindings": {
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.manual",
+    "params": {}
+   },
+   "effectiveHash": "ba007240e7d549f8d6ef1e703775d2022d00dabfc23a042d29e688c7a24819f0"
+  },
+  "synthetic:77291008edb0938feee38d6208321f20": {
+   "id": "s3-focus-sentence-step-word",
+   "focus": {
+    "layer": "sentence"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "word"
+   },
+   "playback": "timed",
+   "bindings": {
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "synthetic:77291008edb0938feee38d6208321f20"
+  },
+  "synthetic:1e565ec69159fe334203c5c8613776c8": {
+   "id": "s4-focus-word-step-sentence",
+   "focus": {
+    "layer": "word"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "sentence"
+   },
+   "playback": "timed",
+   "bindings": {
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "synthetic:1e565ec69159fe334203c5c8613776c8"
+  },
+  "synthetic:2650b482bb0591aa0fbe3b3d88351111": {
+   "id": "timed-pages",
+   "focus": {
+    "layer": "page"
+   },
+   "context": {
+    "layer": "sentence",
+    "before": 0,
+    "after": 0
+   },
+   "navigation": {
+    "step": "page"
+   },
+   "playback": "timed",
+   "bindings": {
+    "tick": {
+     "trigger": "clock.unitEnd",
+     "action": "nav.next"
+    },
+    "sentBack": {
+     "trigger": "key.ArrowUp",
+     "action": "nav.previous",
+     "payload": {
+      "granularity": "sentence"
+     }
+    },
+    "tapNext": {
+     "trigger": "tap.right",
+     "action": "nav.next"
+    },
+    "tapPrevious": {
+     "trigger": "tap.left",
+     "action": "nav.previous"
+    },
+    "swipeNext": {
+     "trigger": "swipe.left",
+     "action": "nav.next"
+    },
+    "swipePrevious": {
+     "trigger": "swipe.right",
+     "action": "nav.previous"
+    },
+    "keyNext": {
+     "trigger": "key.ArrowRight",
+     "action": "nav.next"
+    },
+    "keyPrevious": {
+     "trigger": "key.ArrowLeft",
+     "action": "nav.previous"
+    },
+    "pageDown": {
+     "trigger": "key.PageDown",
+     "action": "nav.next"
+    },
+    "pageUp": {
+     "trigger": "key.PageUp",
+     "action": "nav.previous"
+    },
+    "keyReturn": {
+     "trigger": "key.Escape",
+     "action": "nav.return"
+    },
+    "tapPause": {
+     "trigger": "tap.center",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "tapResume": {
+     "trigger": "tap.center",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "spacePause": {
+     "trigger": "key.Space",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "spaceResume": {
+     "trigger": "key.Space",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "enterResume": {
+     "trigger": "key.Enter",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlPrevious": {
+     "trigger": "control.previous",
+     "action": "nav.previous"
+    },
+    "controlNext": {
+     "trigger": "control.next",
+     "action": "nav.next"
+    },
+    "controlPause": {
+     "trigger": "control.playPause",
+     "action": "playback.pause",
+     "when": [
+      "playing"
+     ]
+    },
+    "controlResume": {
+     "trigger": "control.playPause",
+     "action": "playback.resume",
+     "when": [
+      "paused"
+     ]
+    },
+    "controlReturn": {
+     "trigger": "control.return",
+     "action": "nav.return"
+    }
+   },
+   "timing": {
+    "policy": "timing.wpm",
+    "params": {
+     "wpm": 240,
+     "sentencePauseMs": 0,
+     "pacing": "presentation"
+    }
+   },
+   "effectiveHash": "synthetic:2650b482bb0591aa0fbe3b3d88351111"
+  }
+ },
+ "computedLayers": {
+  "page": [
+   {
+    "start": 0,
+    "end": 150
+   },
+   {
+    "start": 150,
+    "end": 212
+   },
+   {
+    "start": 212,
+    "end": 312
+   },
+   {
+    "start": 312,
+    "end": 425
+   },
+   {
+    "start": 425,
+    "end": 537
+   },
+   {
+    "start": 537,
+    "end": 688
+   },
+   {
+    "start": 688,
+    "end": 1263
+   },
+   {
+    "start": 1263,
+    "end": 1350
+   }
+  ]
+ },
+ "journal": {
+  "schema": "action-journal/3",
+  "sessionId": "golden-rsvp-word",
+  "initialState": {
+   "schema": "reading-state/1",
+   "documentRevision": "647dbd32df3516fe87a85929b0eaec1a436591621f7b065929a916fb39f7331b",
+   "progress": {
+    "revisionHash": "647dbd32df3516fe87a85929b0eaec1a436591621f7b065929a916fb39f7331b",
+    "start": 0,
+    "side": "after"
+   },
+   "activeConfiguration": "rsvp-word",
+   "explicitFocus": null,
+   "selection": null,
+   "excursions": [],
+   "playbackStatus": "paused"
+  },
+  "initialConfigurations": {
+   "rsvp-word": "2ae7756a549bfa89f995b3fb96f20044a3e3a9857dfcd3054c9a2232a9e3974f",
+   "paced-phrase": "dc733816f271d6dabd26a308601a29c90cb1aa61e0481394771d7eaccf4acdca",
+   "paced-sentence": "43974c9d9c0a06ebffbeccf00299b7ec8320d1562a67f7f744131d8ab59d04db",
+   "conventional": "8bbcc42c3c0bddf559b18503194c382197f5e0033f2acc380c9176cdd60c4e6a",
+   "phrase": "7a57547ec46312ade9d5716934ea355ae6f21982ae6bbed05befe3a8e59dd75a",
+   "magnified-pane": "ba007240e7d549f8d6ef1e703775d2022d00dabfc23a042d29e688c7a24819f0",
+   "s3-focus-sentence-step-word": "synthetic:77291008edb0938feee38d6208321f20",
+   "s4-focus-word-step-sentence": "synthetic:1e565ec69159fe334203c5c8613776c8",
+   "timed-pages": "synthetic:2650b482bb0591aa0fbe3b3d88351111"
+  },
+  "initialLayers": {
+   "word": "ee2e03a5d957d20ba5c797794173f74eac1ba366102934666c2e6548c71de0a2",
+   "sentence": "6d5976a15c08623a1f02af111b1d7f2e91714d0ce0b8bef10d78e16ddec6291d",
+   "paragraph": "6a3b271c633f20ada13e22f64ee0b2915dcfb618c9152e48737866aa90780ec2",
+   "phrase": "58c893f6980431bd67e4e92121f7dda5efa7b275350f735f28c10b30d63984cf",
+   "page": "1af61d63c3be5d3ea34f176a7a57c7b427e890ec8a5eb668e6186ef6cf071dae"
+  },
+  "entries": [
+   {
+    "kind": "action",
+    "seq": 0,
+    "t": 0,
+    "source": {
+     "kind": "direct"
+    },
+    "action": {
+     "type": "playback.resume"
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 0,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 1,
+    "t": 250,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 0,
+      "end": 3
+     },
+     "durationMs": 250,
+     "scheduledAt": 0,
+     "startedAt": 0,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 4
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 4,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 2,
+    "t": 500,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 4,
+      "end": 10
+     },
+     "durationMs": 250,
+     "scheduledAt": 250,
+     "startedAt": 250,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 11
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 11,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 3,
+    "t": 750,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 11,
+      "end": 15
+     },
+     "durationMs": 250,
+     "scheduledAt": 500,
+     "startedAt": 500,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 16
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 16,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 4,
+    "t": 1000,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 16,
+      "end": 23
+     },
+     "durationMs": 250,
+     "scheduledAt": 750,
+     "startedAt": 750,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 25
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 25,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 5,
+    "t": 1000,
+    "source": {
+     "kind": "system",
+     "reason": "obstructed"
+    },
+    "action": {
+     "type": "playback.pause"
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 25,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "paused",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 6,
+    "t": 6000,
+    "source": {
+     "kind": "system",
+     "reason": "obstruction-ended"
+    },
+    "action": {
+     "type": "playback.resume"
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 25,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 7,
+    "t": 6250,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 25,
+      "end": 30
+     },
+     "durationMs": 250,
+     "scheduledAt": 6000,
+     "startedAt": 6000,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 31
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 31,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 8,
+    "t": 6500,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 31,
+      "end": 34
+     },
+     "durationMs": 250,
+     "scheduledAt": 6250,
+     "startedAt": 6250,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 35
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 35,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 9,
+    "t": 6750,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 35,
+      "end": 44
+     },
+     "durationMs": 250,
+     "scheduledAt": 6500,
+     "startedAt": 6500,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 45
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 45,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   },
+   {
+    "kind": "action",
+    "seq": 10,
+    "t": 7000,
+    "source": {
+     "kind": "timeline",
+     "trigger": "clock.unitEnd",
+     "unit": {
+      "start": 45,
+      "end": 47
+     },
+     "durationMs": 250,
+     "scheduledAt": 6750,
+     "startedAt": 6750,
+     "delayMs": 250
+    },
+    "action": {
+     "type": "nav.next"
+    },
+    "resolution": {
+     "layer": "word",
+     "origin": "stored",
+     "to": 48
+    },
+    "outcome": {
+     "status": "applied"
+    },
+    "after": {
+     "progress": 48,
+     "explicitFocus": null,
+     "selection": null,
+     "excursions": [],
+     "playback": "playing",
+     "configuration": "rsvp-word"
+    }
+   }
+  ]
+ },
+ "expect": {
+  "entries": 11,
+  "finalDigest": {
+   "progress": 48,
+   "explicitFocus": null,
+   "selection": null,
+   "excursions": [],
+   "playback": "playing",
+   "configuration": "rsvp-word"
+  }
+ }
+}

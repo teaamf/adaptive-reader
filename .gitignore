@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Local reading data: session exports and scratch files stay out of version control.
+*.journal.jsonl
+*.observations.jsonl
+*.manifest.json
+!corpus/**
+!fixtures/**
+scratch/

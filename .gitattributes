@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Fixture bytes feed sourcePackageHash: never convert them.
+fixtures/** -text
+corpus/raw/** -text
+# R3.0/R3.1a evidence whose SHA-256 is recorded (manifests, O13 results, review archives): keep the bytes as written.
+docs/r3/** -text
+evidence/** -text
+tools/o13/** -text
+tools/history/** -text
+"research_notes/R3 architectural reconciliation redo/**" -text

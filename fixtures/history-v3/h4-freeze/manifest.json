@@ -1,0 +1,3454 @@
+{
+  "schema": "session-manifest/2",
+  "sessionId": "session-mxfdasxr-8mcm7s",
+  "exportId": "export-mxfdav1f-2ovhvo",
+  "startedAt": "2026-12-09T00:05:58.897Z",
+  "exportedAt": "2026-12-09T00:06:01.636Z",
+  "clock": "fake",
+  "status": {
+    "state": "in-progress",
+    "reason": null,
+    "lastCheckpoint": {
+      "t": 0,
+      "at": "2026-12-09T00:05:59.191Z"
+    }
+  },
+  "document": {
+    "docId": "fixture-multilingual",
+    "href": "fixture-multilingual",
+    "revisionHash": "647dbd32df3516fe87a85929b0eaec1a436591621f7b065929a916fb39f7331b",
+    "sourcePackageHash": "0024a930876470730af6ad2faf55dc8f59bb1c9bda2be563e9206aae4ad5bf1c",
+    "sourceHashBasis": "bytes",
+    "canonicalizationVersion": "canon-html/2"
+  },
+  "layers": [
+    {
+      "kind": "word",
+      "id": "e291e4bfd657d6f78a220f340bffdcf298609b943054bbbeba860f440bf45b32",
+      "origin": "rule",
+      "spansHash": "ee2e03a5d957d20ba5c797794173f74eac1ba366102934666c2e6548c71de0a2",
+      "segmenter": {
+        "name": "intl-segmenter",
+        "version": "ecma402"
+      }
+    },
+    {
+      "kind": "sentence",
+      "id": "4705b4f4ea710622cc92f26cc0b8da1834ae29fbd7a8d32121edee676d24652f",
+      "origin": "rule",
+      "spansHash": "6d5976a15c08623a1f02af111b1d7f2e91714d0ce0b8bef10d78e16ddec6291d",
+      "segmenter": {
+        "name": "intl-segmenter",
+        "version": "ecma402"
+      }
+    },
+    {
+      "kind": "paragraph",
+      "id": "031440c39a4ca59283f3d365f75ace9b3d1fd0923f828ccaa8be73ebfbbbb188",
+      "origin": "rule",
+      "spansHash": "6a3b271c633f20ada13e22f64ee0b2915dcfb618c9152e48737866aa90780ec2",
+      "segmenter": {
+        "name": "block-separator",
+        "version": "1"
+      }
+    },
+    {
+      "kind": "phrase",
+      "id": "8c1f1922bb4cefceb65f533559d310df3e8a2fd70dbd4ca47b9435c0ab854d16",
+      "origin": "rule",
+      "spansHash": "58c893f6980431bd67e4e92121f7dda5efa7b275350f735f28c10b30d63984cf",
+      "segmenter": {
+        "name": "phrase-rule",
+        "version": "1"
+      }
+    },
+    {
+      "kind": "chapter",
+      "id": "baabc1baf5be11c967fbea2a2a95a065ddbb9cfdd72f61407302e1a02604b63c",
+      "origin": "authored",
+      "spansHash": "53da66e4be3486865d56a2ce0e7bcfcda4bea7375e82bce831b451ac450629ce",
+      "segmenter": {
+        "name": "chapter-heading",
+        "version": "1"
+      }
+    }
+  ],
+  "computedLayers": [],
+  "configurations": {
+    "2315426c86634a16c08ededdf1ef64f7250390efa25e8e4945609c94010c988e": {
+      "modeId": "conventional",
+      "requestedHash": "c12dc7d872828cce807fceb0d9dff2b3e028872ea9d11de18e11fa34d56b4006",
+      "effectiveHash": "2315426c86634a16c08ededdf1ef64f7250390efa25e8e4945609c94010c988e",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "conventional",
+          "name": "Conventional reading"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "conventional"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "page",
+            "count": 1
+          },
+          "context": {
+            "layer": "page",
+            "before": 0,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.paginated",
+              "version": "1",
+              "params": {
+                "maxLineLengthCh": 66,
+                "marginsEm": 2
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {}
+          },
+          "navigation": {
+            "step": "page"
+          },
+          "interaction": {
+            "bindings": {
+              "paraFwd": {
+                "trigger": "key.ArrowDown",
+                "action": "nav.next",
+                "payload": {
+                  "granularity": "paragraph"
+                }
+              },
+              "paraBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "paragraph"
+                }
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.manual",
+            "version": "1",
+            "params": {},
+            "automatic": false
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "requested": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "presentation.layout.params.marginsEm",
+          "effective": 2,
+          "source": "default",
+          "reason": "Page margins in em"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.paginated@1": "dom-0.2.0",
+          "timing.manual@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "905de5b3d8b5cd9a2d230e308d59719a6b051c6c2b01767c32d04b1533a17bfd": {
+      "modeId": "phrase",
+      "requestedHash": "5ba882f79e0716df755650f6df5760494e2624d6d11fc4a31e25c363e9c9eceb",
+      "effectiveHash": "905de5b3d8b5cd9a2d230e308d59719a6b051c6c2b01767c32d04b1533a17bfd",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "phrase",
+          "name": "Phrase-based reading"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "phrase"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "phrase",
+            "count": 1
+          },
+          "context": {
+            "layer": "sentence",
+            "before": 1,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.paginated",
+              "version": "1",
+              "params": {
+                "maxLineLengthCh": 66,
+                "marginsEm": 2
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "instant"
+              },
+              "rest": {
+                "target": "rest",
+                "class": "paint",
+                "style": {
+                  "color": "muted"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "phrase"
+          },
+          "interaction": {
+            "bindings": {
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.manual",
+            "version": "1",
+            "params": {},
+            "automatic": false
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "requested": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "presentation.emphasis.focus.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.emphasis.rest.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout.params.marginsEm",
+          "effective": 2,
+          "source": "default",
+          "reason": "Page margins in em"
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Maximum line length in characters"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.paginated@1": "dom-0.2.0",
+          "timing.manual@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "b3ceb81d92afd78abb783daa4d69f05dd1e883875bf3d8018b9d930ec5602758": {
+      "modeId": "magnified-pane",
+      "requestedHash": "7c4aab81e7a0830ebf208871514f7482a88631a241ce20b689d38e24c47bcb34",
+      "effectiveHash": "b3ceb81d92afd78abb783daa4d69f05dd1e883875bf3d8018b9d930ec5602758",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "magnified-pane",
+          "name": "Magnified focus with context (pane)"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "phrase",
+            "magnified-pane"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "phrase",
+            "count": 1
+          },
+          "context": {
+            "layer": "paragraph",
+            "before": 0,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.focus-panel",
+              "version": "1",
+              "params": {
+                "panelScale": 2.2,
+                "panelPosition": "top",
+                "maxLineLengthCh": 66
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "instant"
+              },
+              "rest": {
+                "target": "rest",
+                "class": "paint",
+                "style": {
+                  "color": "muted"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "phrase"
+          },
+          "interaction": {
+            "bindings": {
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.manual",
+            "version": "1",
+            "params": {},
+            "automatic": false
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "requested": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "presentation.emphasis.focus.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.emphasis.rest.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Line length of the stable context text"
+        },
+        {
+          "path": "presentation.layout.params.panelPosition",
+          "effective": "top",
+          "source": "default",
+          "reason": "Where the focal pane sits"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.focus-panel@1": "dom-0.1.0",
+          "timing.manual@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "41a50ab34b7e02d76ae5fa266ad9553791e9538e26067b1d178073066eaf745a": {
+      "modeId": "magnified-inline",
+      "requestedHash": "77b897f9191ee49854d7608152a3d8ff032525958dc55b6a2ebcadf02c37f76e",
+      "effectiveHash": "41a50ab34b7e02d76ae5fa266ad9553791e9538e26067b1d178073066eaf745a",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "magnified-inline",
+          "name": "Magnified focus (inline, experimental)"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "phrase",
+            "magnified-pane",
+            "magnified-inline"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "phrase",
+            "count": 1
+          },
+          "context": {
+            "layer": "paragraph",
+            "before": 0,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.focus-panel",
+              "version": "1",
+              "params": {
+                "panelScale": 2.2,
+                "panelPosition": "top",
+                "maxLineLengthCh": 66
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "animated"
+              },
+              "rest": {
+                "target": "rest",
+                "class": "paint",
+                "style": {
+                  "color": "muted"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "phrase"
+          },
+          "interaction": {
+            "bindings": {
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.manual",
+            "version": "1",
+            "params": {},
+            "automatic": false
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "requested": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "requested": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "requested": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while playing; this configuration's progression is manual"
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "requested": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "inapplicable",
+          "reason": "applies only while paused; this configuration's progression is manual"
+        },
+        {
+          "path": "presentation.emphasis.rest.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout",
+          "requested": "layout.inline-magnify@1",
+          "effective": "layout.focus-panel@1",
+          "source": "capability-fallback",
+          "reason": "layout.inline-magnify@1 unavailable on \"desktop\" with renderer \"dom\": no implementation in renderer \"dom@0.2.0\""
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Line length of the stable context text"
+        },
+        {
+          "path": "presentation.layout.params.panelPosition",
+          "effective": "top",
+          "source": "default",
+          "reason": "Where the focal pane sits"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.focus-panel@1": "dom-0.1.0",
+          "timing.manual@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "1951500e0a8c1965e0e53bb311644f47441665e95b690629bb8196d17c679d06": {
+      "modeId": "rsvp-word",
+      "requestedHash": "6ed294eb162d8b079957a0b8d57aece952af36a917f41e45233a5b1de24b75fc",
+      "effectiveHash": "1951500e0a8c1965e0e53bb311644f47441665e95b690629bb8196d17c679d06",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "rsvp-word",
+          "name": "Word-by-word RSVP"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "rsvp-word"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "word",
+            "count": 1
+          },
+          "context": {
+            "layer": "sentence",
+            "before": 0,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.focus-panel",
+              "version": "1",
+              "params": {
+                "panelScale": 3,
+                "panelPosition": "top",
+                "maxLineLengthCh": 66
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "word"
+          },
+          "interaction": {
+            "bindings": {
+              "tick": {
+                "trigger": "clock.unitEnd",
+                "action": "nav.next"
+              },
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "tapPause": {
+                "trigger": "tap.center",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "tapResume": {
+                "trigger": "tap.center",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "spacePause": {
+                "trigger": "key.Space",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "spaceResume": {
+                "trigger": "key.Space",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "enterResume": {
+                "trigger": "key.Enter",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlPause": {
+                "trigger": "control.playPause",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "controlResume": {
+                "trigger": "control.playPause",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.wpm",
+            "version": "1",
+            "params": {
+              "wpm": 240,
+              "sentencePauseMs": 0,
+              "pacing": "presentation"
+            },
+            "automatic": true
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "presentation.emphasis.focus.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Line length of the stable context text"
+        },
+        {
+          "path": "presentation.layout.params.panelPosition",
+          "effective": "top",
+          "source": "default",
+          "reason": "Where the focal pane sits"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        },
+        {
+          "path": "timing.params.pacing",
+          "effective": "presentation",
+          "source": "default",
+          "reason": "presentation: a unit's time starts when the renderer has presented it, so a slow renderer slows reading and nothing is skipped; clock: keep the target timeline even if units are replaced before being presented"
+        },
+        {
+          "path": "timing.params.sentencePauseMs",
+          "effective": 0,
+          "source": "default",
+          "reason": "Extra pause at sentence ends (calibratable; no evidence-based default)"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.focus-panel@1": "dom-0.1.0",
+          "timing.wpm@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "3809a241b640baea6ba352d1d329f9f626671effcb50bcc85fd5849a021f96af": {
+      "modeId": "paced-phrase",
+      "requestedHash": "32f6d5473b4a123df26d72ea0787eaa515eb542e8dc1cd9442c986a89b91dee1",
+      "effectiveHash": "3809a241b640baea6ba352d1d329f9f626671effcb50bcc85fd5849a021f96af",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "paced-phrase",
+          "name": "Automatically paced phrases"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "phrase",
+            "paced-phrase"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "phrase",
+            "count": 1
+          },
+          "context": {
+            "layer": "sentence",
+            "before": 1,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.paginated",
+              "version": "1",
+              "params": {
+                "maxLineLengthCh": 66,
+                "marginsEm": 2
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "instant"
+              },
+              "rest": {
+                "target": "rest",
+                "class": "paint",
+                "style": {
+                  "color": "muted"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "phrase"
+          },
+          "interaction": {
+            "bindings": {
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tick": {
+                "trigger": "clock.unitEnd",
+                "action": "nav.next"
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "tapPause": {
+                "trigger": "tap.center",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "tapResume": {
+                "trigger": "tap.center",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "spacePause": {
+                "trigger": "key.Space",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "spaceResume": {
+                "trigger": "key.Space",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "enterResume": {
+                "trigger": "key.Enter",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlPause": {
+                "trigger": "control.playPause",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "controlResume": {
+                "trigger": "control.playPause",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.wpm",
+            "version": "1",
+            "params": {
+              "wpm": 240,
+              "sentencePauseMs": 0,
+              "pacing": "presentation"
+            },
+            "automatic": true
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "presentation.emphasis.focus.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.emphasis.rest.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout.params.marginsEm",
+          "effective": 2,
+          "source": "default",
+          "reason": "Page margins in em"
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Maximum line length in characters"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        },
+        {
+          "path": "timing.params.pacing",
+          "effective": "presentation",
+          "source": "default",
+          "reason": "presentation: a unit's time starts when the renderer has presented it, so a slow renderer slows reading and nothing is skipped; clock: keep the target timeline even if units are replaced before being presented"
+        },
+        {
+          "path": "timing.params.sentencePauseMs",
+          "effective": 0,
+          "source": "default",
+          "reason": "Extra pause at sentence ends (calibratable; no evidence-based default)"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.paginated@1": "dom-0.2.0",
+          "timing.wpm@1": "core-pacer-0.1.0"
+        }
+      }
+    },
+    "8fd4f0e5b3f8366f6e97df4e8a60ce64df8f14a7cb1768f1bd2129c55c7ed108": {
+      "modeId": "paced-sentence",
+      "requestedHash": "6055ff4a2918f455f60e9998e290cfe25ffc858c1c46cbbe6c153bdc11a72ba6",
+      "effectiveHash": "8fd4f0e5b3f8366f6e97df4e8a60ce64df8f14a7cb1768f1bd2129c55c7ed108",
+      "effective": {
+        "apiVersion": "reading.local/v0alpha1",
+        "kind": "EffectiveReadingMode",
+        "metadata": {
+          "id": "paced-sentence",
+          "name": "Automatically paced sentences"
+        },
+        "resolvedFrom": {
+          "modes": [
+            "phrase",
+            "paced-phrase",
+            "paced-sentence"
+          ],
+          "preferences": null,
+          "interface": "standard",
+          "device": "desktop",
+          "renderer": "dom"
+        },
+        "spec": {
+          "selection": {
+            "focusUnit": "sentence",
+            "count": 1
+          },
+          "context": {
+            "layer": "paragraph",
+            "before": 0,
+            "after": 0
+          },
+          "presentation": {
+            "layout": {
+              "policy": "layout.paginated",
+              "version": "1",
+              "params": {
+                "maxLineLengthCh": 66,
+                "marginsEm": 2
+              }
+            },
+            "typography": {
+              "fontFamily": "system-ui",
+              "fontSizePx": 18,
+              "lineHeight": 1.5,
+              "letterSpacingEm": 0,
+              "wordSpacingEm": 0
+            },
+            "emphasis": {
+              "focus": {
+                "target": "focus",
+                "class": "paint",
+                "style": {
+                  "background": "highlight"
+                },
+                "transition": "instant"
+              },
+              "rest": {
+                "target": "rest",
+                "class": "paint",
+                "style": {
+                  "color": "muted"
+                },
+                "transition": "instant"
+              }
+            }
+          },
+          "navigation": {
+            "step": "sentence"
+          },
+          "interaction": {
+            "bindings": {
+              "sentBack": {
+                "trigger": "key.ArrowUp",
+                "action": "nav.previous",
+                "payload": {
+                  "granularity": "sentence"
+                }
+              },
+              "tick": {
+                "trigger": "clock.unitEnd",
+                "action": "nav.next"
+              },
+              "tapNext": {
+                "trigger": "tap.right",
+                "action": "nav.next"
+              },
+              "tapPrevious": {
+                "trigger": "tap.left",
+                "action": "nav.previous"
+              },
+              "swipeNext": {
+                "trigger": "swipe.left",
+                "action": "nav.next"
+              },
+              "swipePrevious": {
+                "trigger": "swipe.right",
+                "action": "nav.previous"
+              },
+              "keyNext": {
+                "trigger": "key.ArrowRight",
+                "action": "nav.next"
+              },
+              "keyPrevious": {
+                "trigger": "key.ArrowLeft",
+                "action": "nav.previous"
+              },
+              "pageDown": {
+                "trigger": "key.PageDown",
+                "action": "nav.next"
+              },
+              "pageUp": {
+                "trigger": "key.PageUp",
+                "action": "nav.previous"
+              },
+              "keyReturn": {
+                "trigger": "key.Escape",
+                "action": "nav.return"
+              },
+              "tapPause": {
+                "trigger": "tap.center",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "tapResume": {
+                "trigger": "tap.center",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "spacePause": {
+                "trigger": "key.Space",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "spaceResume": {
+                "trigger": "key.Space",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "enterResume": {
+                "trigger": "key.Enter",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlPrevious": {
+                "trigger": "control.previous",
+                "action": "nav.previous"
+              },
+              "controlNext": {
+                "trigger": "control.next",
+                "action": "nav.next"
+              },
+              "controlPause": {
+                "trigger": "control.playPause",
+                "action": "playback.pause",
+                "when": [
+                  "playing"
+                ]
+              },
+              "controlResume": {
+                "trigger": "control.playPause",
+                "action": "playback.resume",
+                "when": [
+                  "paused"
+                ]
+              },
+              "controlReturn": {
+                "trigger": "control.return",
+                "action": "nav.return"
+              }
+            }
+          },
+          "timing": {
+            "policy": "timing.wpm",
+            "version": "1",
+            "params": {
+              "wpm": 240,
+              "sentencePauseMs": 0,
+              "pacing": "presentation"
+            },
+            "automatic": true
+          }
+        }
+      },
+      "report": [
+        {
+          "path": "interaction.bindings.controlNext",
+          "effective": {
+            "trigger": "control.next",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPause",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlPrevious",
+          "effective": {
+            "trigger": "control.previous",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlResume",
+          "effective": {
+            "trigger": "control.playPause",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.controlReturn",
+          "effective": {
+            "trigger": "control.return",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.enterResume",
+          "effective": {
+            "trigger": "key.Enter",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyNext",
+          "effective": {
+            "trigger": "key.ArrowRight",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyPrevious",
+          "effective": {
+            "trigger": "key.ArrowLeft",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.keyReturn",
+          "effective": {
+            "trigger": "key.Escape",
+            "action": "nav.return"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageDown",
+          "effective": {
+            "trigger": "key.PageDown",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.pageUp",
+          "effective": {
+            "trigger": "key.PageUp",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spacePause",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.spaceResume",
+          "effective": {
+            "trigger": "key.Space",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipeNext",
+          "effective": {
+            "trigger": "swipe.left",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.swipePrevious",
+          "effective": {
+            "trigger": "swipe.right",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapNext",
+          "effective": {
+            "trigger": "tap.right",
+            "action": "nav.next"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPause",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.pause",
+            "when": [
+              "playing"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapPrevious",
+          "effective": {
+            "trigger": "tap.left",
+            "action": "nav.previous"
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "interaction.bindings.tapResume",
+          "effective": {
+            "trigger": "tap.center",
+            "action": "playback.resume",
+            "when": [
+              "paused"
+            ]
+          },
+          "source": "interface",
+          "reason": "interface profile \"standard\""
+        },
+        {
+          "path": "presentation.emphasis.focus.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.emphasis.rest.transition",
+          "effective": "instant",
+          "source": "default",
+          "reason": "emphasis changes are instant unless animation is requested"
+        },
+        {
+          "path": "presentation.layout.params.marginsEm",
+          "effective": 2,
+          "source": "default",
+          "reason": "Page margins in em"
+        },
+        {
+          "path": "presentation.layout.params.maxLineLengthCh",
+          "effective": 66,
+          "source": "default",
+          "reason": "Maximum line length in characters"
+        },
+        {
+          "path": "presentation.typography.fontFamily",
+          "effective": "system-ui",
+          "source": "default",
+          "reason": "CSS font family"
+        },
+        {
+          "path": "presentation.typography.fontSizePx",
+          "effective": 18,
+          "source": "default",
+          "reason": "Body font size in CSS px"
+        },
+        {
+          "path": "presentation.typography.letterSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Letter spacing in em"
+        },
+        {
+          "path": "presentation.typography.lineHeight",
+          "effective": 1.5,
+          "source": "default",
+          "reason": "Unitless line height"
+        },
+        {
+          "path": "presentation.typography.wordSpacingEm",
+          "effective": 0,
+          "source": "default",
+          "reason": "Word spacing in em"
+        },
+        {
+          "path": "selection.count",
+          "effective": 1,
+          "source": "default",
+          "reason": "one focal unit"
+        },
+        {
+          "path": "timing.params.pacing",
+          "effective": "presentation",
+          "source": "default",
+          "reason": "presentation: a unit's time starts when the renderer has presented it, so a slow renderer slows reading and nothing is skipped; clock: keep the target timeline even if units are replaced before being presented"
+        },
+        {
+          "path": "timing.params.sentencePauseMs",
+          "effective": 0,
+          "source": "default",
+          "reason": "Extra pause at sentence ends (calibratable; no evidence-based default)"
+        }
+      ],
+      "engine": {
+        "core": "0.5.0",
+        "schema": "reading.local/v0alpha1",
+        "renderer": "dom@0.2.0",
+        "policies": {
+          "layout.paginated@1": "dom-0.2.0",
+          "timing.wpm@1": "core-pacer-0.1.0"
+        }
+      }
+    }
+  },
+  "activeConfigurations": {
+    "conventional": "2315426c86634a16c08ededdf1ef64f7250390efa25e8e4945609c94010c988e",
+    "phrase": "905de5b3d8b5cd9a2d230e308d59719a6b051c6c2b01767c32d04b1533a17bfd",
+    "magnified-pane": "b3ceb81d92afd78abb783daa4d69f05dd1e883875bf3d8018b9d930ec5602758",
+    "magnified-inline": "41a50ab34b7e02d76ae5fa266ad9553791e9538e26067b1d178073066eaf745a",
+    "rsvp-word": "1951500e0a8c1965e0e53bb311644f47441665e95b690629bb8196d17c679d06",
+    "paced-phrase": "3809a241b640baea6ba352d1d329f9f626671effcb50bcc85fd5849a021f96af",
+    "paced-sentence": "8fd4f0e5b3f8366f6e97df4e8a60ce64df8f14a7cb1768f1bd2129c55c7ed108"
+  },
+  "device": {
+    "id": "desktop",
+    "capabilities": {
+      "display.refresh": "fast",
+      "animation": true,
+      "input.pointer": true,
+      "input.keyboard": true,
+      "input.switch": false,
+      "audio.tts": true
+    }
+  },
+  "files": {
+    "journal": {
+      "schema": "action-journal/3",
+      "entries": 7,
+      "sha256": "d96b7a76ffb97b759af6f36b6af0fc11a0797edd3dcbc166f87ddbab070e73e9"
+    },
+    "observations": {
+      "schema": "observation-log/2",
+      "records": 18,
+      "sha256": "8c0301c030f3d257370ac0cd7263d47dd0d43b0d52ae865d6f434854cb73b8f8"
+    }
+  },
+  "finalDigest": {
+    "progress": 11,
+    "explicitFocus": null,
+    "selection": null,
+    "excursions": [],
+    "playback": "paused",
+    "configuration": "rsvp-word"
+  },
+  "dataDictionary": {
+    "schema": "data-dictionary/1",
+    "timeBases": {
+      "journal.t": "Session clock (monotonic ms) when the action was dispatched by its handler; not the input event's own timestamp.",
+      "observation.tMono": "Session clock (monotonic ms), the same base as journal.t.",
+      "observation.tWall": "Wall-clock ISO time, informational only: it can jump (sleep, clock changes).",
+      "source.timeline.startedAt": "Session clock when the unit's display started (moved back on a speed change so the elapsed fraction is kept).",
+      "source.timeline.delayMs": "The last delay scheduled for the unit; scheduledAt + delayMs is when its end was due."
+    },
+    "quantities": {
+      "intended presentation duration": "From the pacing configuration and the journalled schedule (durationMs).",
+      "estimated presentation start": "A `presented` observation: a rendering opportunity (requestAnimationFrame, before paint). Estimated.",
+      "estimated presentation interval": "ui_presentation_ms/2, from presented and state observations, with censoring. Estimated.",
+      "physical display duration": "Not measured.",
+      "attentive reading time": "Not measured. Text being shown does not establish that it was read.",
+      "comprehension": "Not measured by the reader; only by a separate outcome measure."
+    },
+    "censoring": {
+      "hidden": "From visibility=hidden until visible: excluded, interval censored.",
+      "obstructed": "From an obstruction (a sheet or panel over the reading area) until it ends: excluded, interval censored. Paced playback is held meanwhile (journalled pause, reason obstructed). Whether the covered unit itself was hidden is not measured: any open sheet counts.",
+      "suspended": "freeze/pagehide where the engine reports them: interval censored. Absence of such an event is not evidence of continuous display.",
+      "clock-gap": "Flag: wall-clock and monotonic gaps disagree beyond tolerance (possible sleep or suspension without an event). Meaningless when clock is \"fake\" (tests): the session clock then does not follow real time.",
+      "idle": "Not applied. Inactivity is not absence of reading; an idle threshold may only be a separately labelled heuristic.",
+      "open at end": "An interval open when the log ends is censored with the session status (in-progress, interrupted)."
+    },
+    "guarantees": {
+      "deterministic replay": "Identical valid inputs reproduce identical logical state transitions.",
+      "internal consistency": "Modified, missing, reordered or mismatched records are detected against the expectations recorded here.",
+      "authenticity": "Not claimed."
+    }
+  }
+}

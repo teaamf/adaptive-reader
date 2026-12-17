@@ -1,0 +1,21 @@
+{
+ "schema": "history-v4-plan2-scenario/1",
+ "scenario": "p2-timed-pages",
+ "description": "Conventional pages advancing by sentence, large text in between (a new computed page layer), one page back while playing, then a pause",
+ "steps": [
+  "viewport 480x330",
+  "compose conventional, navigation sentence, progression paced-sentence",
+  "playback.resume",
+  "tick 12000 ms",
+  "setLargeText(true)",
+  "tick 12000 ms",
+  "nav.previous",
+  "tick 2000 ms",
+  "playback.pause"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxkrtbfj-5rkvi9.export-mxkrtiwo-i4xrcw.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxkrtbfj-5rkvi9.export-mxkrtiwo-i4xrcw.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxkrtbfj-5rkvi9.export-mxkrtiwo-i4xrcw.manifest.json"
+ }
+}

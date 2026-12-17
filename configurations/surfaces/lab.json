@@ -1,0 +1,13 @@
+{
+  "apiVersion": "reading.local/v0alpha2",
+  "kind": "ControlSurface",
+  "metadata": { "id": "lab", "version": 3, "name": "Laboratory", "description": "Research use: every document, setting and diagnostic in view. Version 3: executed from a document (R3.4); 2: O17; 1: R2.6." },
+  "spec": {
+    "names": "research",
+    "bars": {
+      "shelf": { "edge": "top", "order": 0, "sizePx": 48, "groups": [["library", "chapters"]] },
+      "reading": { "edge": "top", "order": 1, "sizePx": 48, "groups": [["previous", "next", "playPause", "return"], ["quickSettings"]] },
+      "status": { "edge": "bottom", "order": 0, "sizePx": 30, "groups": [["diagnostics"], ["export", "compose", "surfaces", "sessions", "report"]] }
+    }
+  }
+}

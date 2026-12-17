@@ -1,0 +1,6 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "DeviceProfile",
+  "metadata": { "id": "desktop", "name": "Desktop browser" },
+  "spec": { "capabilities": { "display.refresh": "fast", "animation": true, "input.pointer": true, "input.keyboard": true, "input.switch": false, "audio.tts": true } }
+}

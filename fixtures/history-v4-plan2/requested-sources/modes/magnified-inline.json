@@ -1,0 +1,15 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": { "id": "magnified-inline", "name": "Magnified focus (inline, experimental)", "description": "ADR-009 variant C: inline enlargement, degrading to the stable pane where reflow is too costly." },
+  "spec": {
+    "extends": "magnified-pane",
+    "presentation": {
+      "layout": {
+        "policy": "layout.inline-magnify", "version": "1", "params": { "scale": 1.6 },
+        "fallback": { "policy": "layout.focus-panel", "version": "1", "params": { "panelScale": 2.2 } }
+      },
+      "emphasis": { "focus": { "target": "focus", "class": "paint", "transition": "animated", "style": { "background": "highlight" } } }
+    }
+  }
+}

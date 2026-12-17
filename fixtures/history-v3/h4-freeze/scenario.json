@@ -1,0 +1,19 @@
+{
+ "schema": "history-v3-scenario/1",
+ "scenario": "h4-freeze",
+ "description": "Timed RSVP; the page receives a lifecycle 'freeze' event (the baseline reader treats it like hiding: a system pause), 1 s passes, then 'resume' (visible again; playback does not restart by itself)",
+ "steps": [
+  "mode rsvp-word",
+  "click Play",
+  "tick 700 ms",
+  "document freeze event",
+  "clock +1000 ms",
+  "document resume event",
+  "tick 500 ms"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxfdasxr-8mcm7s.export-mxfdav1f-2ovhvo.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxfdasxr-8mcm7s.export-mxfdav1f-2ovhvo.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxfdasxr-8mcm7s.export-mxfdav1f-2ovhvo.manifest.json"
+ }
+}

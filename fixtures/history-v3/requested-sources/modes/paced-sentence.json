@@ -1,0 +1,15 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": {
+    "id": "paced-sentence",
+    "name": "Automatically paced sentences",
+    "description": "Sentence focus within paragraph context, advanced by the pacer."
+  },
+  "spec": {
+    "extends": "paced-phrase",
+    "selection": { "focusUnit": "sentence" },
+    "context": { "layer": "paragraph", "before": 0, "after": 0 },
+    "navigation": { "step": "sentence" }
+  }
+}

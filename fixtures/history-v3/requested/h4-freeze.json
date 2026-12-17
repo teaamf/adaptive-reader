@@ -1,0 +1,1410 @@
+{
+ "schema": "history-v3-requested/1",
+ "scenario": "h4-freeze",
+ "derivation": "r31a-history-v3-requested-capture.test.ts; each document verified: canonicalHash(document) = recorded requestedHash",
+ "requested": {
+  "c12dc7d872828cce807fceb0d9dff2b3e028872ea9d11de18e11fa34d56b4006": {
+   "modeId": "conventional",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "conventional",
+       "name": "Conventional reading",
+       "description": "Paginated text; pages are computed by the layout and navigated like any other layer."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "page"
+       },
+       "context": {
+        "layer": "page",
+        "before": 0,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1",
+         "params": {
+          "maxLineLengthCh": 66
+         }
+        }
+       },
+       "navigation": {
+        "step": "page"
+       },
+       "interaction": {
+        "bindings": {
+         "paraFwd": {
+          "trigger": "key.ArrowDown",
+          "action": "nav.next",
+          "payload": {
+           "granularity": "paragraph"
+          }
+         },
+         "paraBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "paragraph"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "5ba882f79e0716df755650f6df5760494e2624d6d11fc4a31e25c363e9c9eceb": {
+   "modeId": "phrase",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "phrase",
+       "name": "Phrase-based reading",
+       "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "phrase"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 1,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1"
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         },
+         "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+           "color": "muted"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "phrase"
+       },
+       "interaction": {
+        "bindings": {
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "7c4aab81e7a0830ebf208871514f7482a88631a241ce20b689d38e24c47bcb34": {
+   "modeId": "magnified-pane",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "phrase",
+       "name": "Phrase-based reading",
+       "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "phrase"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 1,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1"
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         },
+         "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+           "color": "muted"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "phrase"
+       },
+       "interaction": {
+        "bindings": {
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "magnified-pane",
+       "name": "Magnified focus with context (pane)",
+       "description": "ADR-009 variant B: separate magnified focal pane above stable paragraph context."
+      },
+      "spec": {
+       "extends": "phrase",
+       "context": {
+        "layer": "paragraph",
+        "before": 0,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.focus-panel",
+         "version": "1",
+         "params": {
+          "panelScale": 2.2
+         }
+        }
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "77b897f9191ee49854d7608152a3d8ff032525958dc55b6a2ebcadf02c37f76e": {
+   "modeId": "magnified-inline",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "phrase",
+       "name": "Phrase-based reading",
+       "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "phrase"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 1,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1"
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         },
+         "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+           "color": "muted"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "phrase"
+       },
+       "interaction": {
+        "bindings": {
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "magnified-pane",
+       "name": "Magnified focus with context (pane)",
+       "description": "ADR-009 variant B: separate magnified focal pane above stable paragraph context."
+      },
+      "spec": {
+       "extends": "phrase",
+       "context": {
+        "layer": "paragraph",
+        "before": 0,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.focus-panel",
+         "version": "1",
+         "params": {
+          "panelScale": 2.2
+         }
+        }
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "magnified-inline",
+       "name": "Magnified focus (inline, experimental)",
+       "description": "ADR-009 variant C: inline enlargement, degrading to the stable pane where reflow is too costly."
+      },
+      "spec": {
+       "extends": "magnified-pane",
+       "presentation": {
+        "layout": {
+         "policy": "layout.inline-magnify",
+         "version": "1",
+         "params": {
+          "scale": 1.6
+         },
+         "fallback": {
+          "policy": "layout.focus-panel",
+          "version": "1",
+          "params": {
+           "panelScale": 2.2
+          }
+         }
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "transition": "animated",
+          "style": {
+           "background": "highlight"
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "6ed294eb162d8b079957a0b8d57aece952af36a917f41e45233a5b1de24b75fc": {
+   "modeId": "rsvp-word",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "rsvp-word",
+       "name": "Word-by-word RSVP",
+       "description": "One word at a time in the magnified pane, advanced by the pacer. Pause, step back and return are always available."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "word"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 0,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.focus-panel",
+         "version": "1",
+         "params": {
+          "panelScale": 3
+         }
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "word"
+       },
+       "interaction": {
+        "bindings": {
+         "tick": {
+          "trigger": "clock.unitEnd",
+          "action": "nav.next"
+         },
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.wpm",
+        "version": "1",
+        "params": {
+         "wpm": 240
+        }
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "32f6d5473b4a123df26d72ea0787eaa515eb542e8dc1cd9442c986a89b91dee1": {
+   "modeId": "paced-phrase",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "phrase",
+       "name": "Phrase-based reading",
+       "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "phrase"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 1,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1"
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         },
+         "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+           "color": "muted"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "phrase"
+       },
+       "interaction": {
+        "bindings": {
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "paced-phrase",
+       "name": "Automatically paced phrases",
+       "description": "Phrase mode advanced by the pacer at a words-per-minute rate. Same layout and emphasis as phrase."
+      },
+      "spec": {
+       "extends": "phrase",
+       "interaction": {
+        "bindings": {
+         "tick": {
+          "trigger": "clock.unitEnd",
+          "action": "nav.next"
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.wpm",
+        "version": "1",
+        "params": {
+         "wpm": 240
+        }
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  },
+  "6055ff4a2918f455f60e9998e290cfe25ffc858c1c46cbbe6c153bdc11a72ba6": {
+   "modeId": "paced-sentence",
+   "document": {
+    "modes": [
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "phrase",
+       "name": "Phrase-based reading",
+       "description": "Phrase focus with paint-only emphasis in a stable layout. Focus highlighted, context at full strength, the rest in the muted colour (a legibility floor of 4.5:1, not a tuned optimum)."
+      },
+      "spec": {
+       "selection": {
+        "focusUnit": "phrase"
+       },
+       "context": {
+        "layer": "sentence",
+        "before": 1,
+        "after": 0
+       },
+       "presentation": {
+        "layout": {
+         "policy": "layout.paginated",
+         "version": "1"
+        },
+        "emphasis": {
+         "focus": {
+          "target": "focus",
+          "class": "paint",
+          "style": {
+           "background": "highlight"
+          }
+         },
+         "rest": {
+          "target": "rest",
+          "class": "paint",
+          "style": {
+           "color": "muted"
+          }
+         }
+        }
+       },
+       "navigation": {
+        "step": "phrase"
+       },
+       "interaction": {
+        "bindings": {
+         "sentBack": {
+          "trigger": "key.ArrowUp",
+          "action": "nav.previous",
+          "payload": {
+           "granularity": "sentence"
+          }
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.manual",
+        "version": "1"
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "paced-phrase",
+       "name": "Automatically paced phrases",
+       "description": "Phrase mode advanced by the pacer at a words-per-minute rate. Same layout and emphasis as phrase."
+      },
+      "spec": {
+       "extends": "phrase",
+       "interaction": {
+        "bindings": {
+         "tick": {
+          "trigger": "clock.unitEnd",
+          "action": "nav.next"
+         }
+        }
+       },
+       "timing": {
+        "policy": "timing.wpm",
+        "version": "1",
+        "params": {
+         "wpm": 240
+        }
+       }
+      }
+     },
+     {
+      "apiVersion": "reading.local/v0alpha1",
+      "kind": "ReadingMode",
+      "metadata": {
+       "id": "paced-sentence",
+       "name": "Automatically paced sentences",
+       "description": "Sentence focus within paragraph context, advanced by the pacer."
+      },
+      "spec": {
+       "extends": "paced-phrase",
+       "selection": {
+        "focusUnit": "sentence"
+       },
+       "context": {
+        "layer": "paragraph",
+        "before": 0,
+        "after": 0
+       },
+       "navigation": {
+        "step": "sentence"
+       }
+      }
+     }
+    ],
+    "preferences": null,
+    "interface": {
+     "apiVersion": "reading.local/v0alpha1",
+     "kind": "InterfaceProfile",
+     "metadata": {
+      "id": "standard",
+      "name": "Standard controls",
+      "description": "ADR-012: the same inputs in every mode. Right means next and left means back, always; the centre tap, Space and the Play/Pause control pause while playing and resume while paused. Every required action also has an on-screen control."
+     },
+     "spec": {
+      "bindings": {
+       "tapNext": {
+        "trigger": "tap.right",
+        "action": "nav.next"
+       },
+       "tapPrevious": {
+        "trigger": "tap.left",
+        "action": "nav.previous"
+       },
+       "swipeNext": {
+        "trigger": "swipe.left",
+        "action": "nav.next"
+       },
+       "swipePrevious": {
+        "trigger": "swipe.right",
+        "action": "nav.previous"
+       },
+       "keyNext": {
+        "trigger": "key.ArrowRight",
+        "action": "nav.next"
+       },
+       "keyPrevious": {
+        "trigger": "key.ArrowLeft",
+        "action": "nav.previous"
+       },
+       "pageDown": {
+        "trigger": "key.PageDown",
+        "action": "nav.next"
+       },
+       "pageUp": {
+        "trigger": "key.PageUp",
+        "action": "nav.previous"
+       },
+       "keyReturn": {
+        "trigger": "key.Escape",
+        "action": "nav.return"
+       },
+       "tapPause": {
+        "trigger": "tap.center",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "tapResume": {
+        "trigger": "tap.center",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "spacePause": {
+        "trigger": "key.Space",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "spaceResume": {
+        "trigger": "key.Space",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "enterResume": {
+        "trigger": "key.Enter",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlPrevious": {
+        "trigger": "control.previous",
+        "action": "nav.previous"
+       },
+       "controlNext": {
+        "trigger": "control.next",
+        "action": "nav.next"
+       },
+       "controlPause": {
+        "trigger": "control.playPause",
+        "action": "playback.pause",
+        "when": [
+         "playing"
+        ]
+       },
+       "controlResume": {
+        "trigger": "control.playPause",
+        "action": "playback.resume",
+        "when": [
+         "paused"
+        ]
+       },
+       "controlReturn": {
+        "trigger": "control.return",
+        "action": "nav.return"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

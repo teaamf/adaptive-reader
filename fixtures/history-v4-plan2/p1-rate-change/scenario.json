@@ -1,0 +1,22 @@
+{
+ "schema": "history-v4-plan2-scenario/1",
+ "scenario": "p1-rate-change",
+ "description": "Timed words at the preset speed, 300 wpm from within a dwell (the elapsed part is kept), an obstruction that holds execution, then a pause",
+ "steps": [
+  "mode rsvp-word",
+  "playback.resume",
+  "tick 1100 ms",
+  "setWpm(300)",
+  "tick 900 ms",
+  "obstructed by sheet:settings",
+  "tick 500 ms",
+  "unobstructed",
+  "tick 900 ms",
+  "playback.pause"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxkrt8zh-c5hkn1.export-mxkrta28-g4lsvt.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxkrt8zh-c5hkn1.export-mxkrta28-g4lsvt.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxkrt8zh-c5hkn1.export-mxkrta28-g4lsvt.manifest.json"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "history-v3-scenario/1",
+ "scenario": "h2-configuration-changes",
+ "description": "Timed RSVP, a speed preference change to 300 wpm (a new effective configuration), a switch to paced phrases, then to manual phrases",
+ "steps": [
+  "mode rsvp-word",
+  "click Play",
+  "tick 1000 ms",
+  "setWpm(300)",
+  "tick 1000 ms",
+  "mode paced-phrase",
+  "tick 2000 ms",
+  "mode phrase"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxfd8orx-hupnuf.export-mxfd92mm-3oth73.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxfd8orx-hupnuf.export-mxfd92mm-3oth73.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxfd8orx-hupnuf.export-mxfd92mm-3oth73.manifest.json"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "DeviceProfile",
+  "metadata": { "id": "eink-touch", "name": "E Ink touch reader (no keyboard)" },
+  "spec": { "capabilities": { "display.refresh": "slow", "animation": false, "input.pointer": true, "input.keyboard": false, "input.switch": false, "audio.tts": false } }
+}

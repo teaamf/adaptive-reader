@@ -1,0 +1,5 @@
+{
+  "extends": "../../packages/core/tsconfig.json",
+  "compilerOptions": { "jsx": "react-jsx", "types": ["vite/client"], "resolveJsonModule": true },
+  "include": ["src", "e2e", "vite.config.ts", "playwright.config.ts"]
+}

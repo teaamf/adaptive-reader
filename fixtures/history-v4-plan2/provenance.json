@@ -1,0 +1,25 @@
+{
+ "schema": "history-v4-plan2-provenance/1",
+ "baseCommit": "c1654ac06bfe6ee6b3dc0a696cb4d3cd62a954ce",
+ "baseTree": "2ca151ea4faff3a35b8188c6d0d79376c3fc4784",
+ "capturedAt": "2026-12-12T18:51:22.595Z",
+ "method": "git archive of the base commit into a temp sandbox; its lab served by a dedicated Vite server on 127.0.0.1; scenarios driven in Chromium by tools/history/capture-r32b.spec.ts (the only added file); exports from window.__lab.exports()",
+ "sandboxIdentity": {
+  "files": 649,
+  "treeSha256": "f17648f8abdd34bb2dfea57216288eeea606ad8051cafd44e6ffdfd3b00dad55",
+  "installedLockSha256": "bea55b7d7c7b8cefb754aff8a47457414529e85d989e245700a20ae189556e45",
+  "versions": {
+   "node": "v24.16.0",
+   "vitest": "5.1.0",
+   "vite": "8.3.8",
+   "@playwright/test": "1.65.1",
+   "typescript": "5.9.3"
+  }
+ },
+ "captureSpecSha256": "94568f3b359639a37b74ac696b79253cd95c857b912d46e09266bac016497b19",
+ "captureToolSha256": "b5c4689078b830818d51e97d803522adb90bdc0b50496e325a1255cfb0237b3d",
+ "serverLog": [
+  "[optimizer] scanning dependencies..."
+ ],
+ "personalData": "none: synthetic sessions on the repository's own fixture document"
+}

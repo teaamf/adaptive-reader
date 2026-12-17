@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      Defence in depth for untrusted imports (RS-WF-1, F-R1-4): only this origin may be contacted; no frames,
+      plugins or external media. 'unsafe-inline' for scripts is needed by the Vite dev server's React refresh
+      preamble, and 'unsafe-eval' by Ajv, which compiles the configuration schemas with new Function at run time.
+      Precompiled (standalone) validators and a production build would allow dropping both (finding F-R1-8).
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ws://127.0.0.1:5179 ws://localhost:5179; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
+    <title>Reading Lab</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

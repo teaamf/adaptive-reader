@@ -1,0 +1,8 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "PreferenceLayer",
+  "metadata": { "id": "large-text", "name": "Larger, more spaced text" },
+  "spec": {
+    "presentation": { "typography": { "fontSizePx": 24, "lineHeight": 1.8, "letterSpacingEm": 0.12, "wordSpacingEm": 0.16 } }
+  }
+}

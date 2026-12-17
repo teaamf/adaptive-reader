@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+  <meta charset="utf-8">
+  <title>Fixture: multilingual reading corpus (revision 1)</title>
+  <style>p { margin: 0 }</style>
+  <script>var excluded = "this script text must never reach the canonical text";</script>
+</head>
+<body>
+  <h1 id="title">The Rabbit Hole Fixture</h1>
+
+  <p id="p-intro">Alice was beginning to get very tired of sitting by her sister on the bank. She <em>was <strong>very</strong> curious</em>, and <a href="#fn1" id="ref1" role="doc-noteref">ran</a> after the rabbit.</p>
+
+  <p id="p-repeat-a">The rabbit ran down the hole.</p>
+  <p id="p-repeat-b">The rabbit ran down the hole.</p>
+  <p id="p-repeat-c">The rabbit ran down the hole.</p>
+
+  <p id="p-pt" lang="pt">A canção do coração é uma ação de amor. Não há razão para ficar só.</p>
+  <!-- NFD forms written with combining entities: "élève", "Ça", "très" -->
+  <p id="p-fr" lang="fr">Où est l'e&#x0301;le&#x0300;ve ? C&#x0327;a va tre&#x0300;s bien, merci.</p>
+
+  <p id="p-combining">Stacked marks: a&#x0300;&#x0323; and Vietnamese tiê&#x0301;ng Viê&#x0323;t remain single characters.</p>
+
+  <p id="p-emoji">Family &#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467; waves &#x1F44B;&#x1F3FD; under the flag &#x1F1F5;&#x1F1F9; today.</p>
+
+  <p id="p-ar" lang="ar" dir="rtl">مرحبا بالعالم. هذا نص عربي مع كلمة English ورقم 2026 في الوسط.</p>
+
+  <p id="p-nested">The <span class="a"><span class="b">deeply <em>nested <strong>inline</strong></em></span> elements</span> should read as one sentence.</p>
+
+  <p id="p-whitespace">Soft&shy;hyphen and non&nbsp;breaking   spaces,
+     plus	tabs and line breaks,<br>and an explicit break.</p>
+
+  <p id="p-long">Down, down, down, there was nothing else to do, so Alice soon began talking again, wondering aloud whether the fall would ever come to an end, whether she might fall right through the earth, and how funny it would seem to come out among the people that walk with their heads downward, though she was rather glad there was no one listening, because it did not sound at all the right word, and she had no idea what latitude or longitude she had reached, but she thought they were nice grand words to say.</p>
+
+  <p id="p-delete-me">This paragraph exists only in the first revision and will be deleted.</p>
+
+  <p id="p-edit-me">The cat sat quietly on the old wooden fence.</p>
+
+  <p hidden id="p-hidden">Hidden text must be excluded.</p>
+
+  <aside id="fn1" epub:type="footnote" role="doc-footnote"><p>Footnote one: the rabbit was late. <a href="#ref1" role="doc-backlink">Return</a></p></aside>
+</body>
+</html>

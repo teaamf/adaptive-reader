@@ -1,0 +1,27 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": {
+    "id": "paced-phrase",
+    "name": "Automatically paced phrases",
+    "description": "Phrase mode advanced by the pacer at a words-per-minute rate. Same layout and emphasis as phrase."
+  },
+  "spec": {
+    "extends": "phrase",
+    "interaction": {
+      "bindings": {
+        "tick": {
+          "trigger": "clock.unitEnd",
+          "action": "nav.next"
+        }
+      }
+    },
+    "timing": {
+      "policy": "timing.wpm",
+      "version": "1",
+      "params": {
+        "wpm": 240
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "apiVersion": "reading.local/v0alpha1",
+  "kind": "ReadingMode",
+  "metadata": { "id": "magnified-pane", "name": "Magnified focus with context (pane)", "description": "ADR-009 variant B: separate magnified focal pane above stable paragraph context." },
+  "spec": {
+    "extends": "phrase",
+    "context": { "layer": "paragraph", "before": 0, "after": 0 },
+    "presentation": {
+      "layout": { "policy": "layout.focus-panel", "version": "1", "params": { "panelScale": 2.2 } }
+    }
+  }
+}

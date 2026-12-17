@@ -1,0 +1,16 @@
+{
+ "schema": "history-v3-scenario/1",
+ "scenario": "h1-timed-rsvp",
+ "description": "RSVP word reading at the preset speed: Play, 2 s of timed progression, Pause (lab controls)",
+ "steps": [
+  "mode rsvp-word",
+  "click Play",
+  "tick 2000 ms",
+  "click Pause"
+ ],
+ "exportNames": {
+  "journal": "fixture-multilingual.session-mxfd8ces-4n6gfp.export-mxfd8eed-w2a4dr.journal.jsonl",
+  "observations": "fixture-multilingual.session-mxfd8ces-4n6gfp.export-mxfd8eed-w2a4dr.observations.jsonl",
+  "manifest": "fixture-multilingual.session-mxfd8ces-4n6gfp.export-mxfd8eed-w2a4dr.manifest.json"
+ }
+}
